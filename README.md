@@ -1,10 +1,14 @@
 # pottalink-site
 
-The public website for Pottalink at https://pottalink.com: home page, SMS terms and privacy policy. Plain HTML and one CSS file, served by GitHub Pages from the `main` branch. No build step, no JavaScript.
+The public website for Pottalink at https://pottalink.com: home page, SMS terms and privacy policy. Plain HTML and CSS, served by GitHub Pages from the `main` branch. No build step, no JavaScript.
+
+- **The home page** (`index.html`) has its own stylesheet, `assets/home.css`, in the Pottalink brand: the Linked P mark (`assets/pottalink-mark.svg`, also the favicon), teal `#1E5A6E` and amber `#F2A93B` (hha-app, `packages/design-tokens/brand/`). Designed on the canvas "Pottalink landing page" (Dec 5, 2026). Its phone picture shows a made-up association, "Maple Grove", so it puts no invented facts in a real community's name.
+- **The other pages** (SMS terms, privacy policy, 404) keep `assets/style.css`.
+- **Fonts** are served from this site, so visitors' browsers call no font service: Inter (400, 500, 600) and Space Grotesk (600), Latin subset, from Fontsource 5.3.0, in `assets/fonts/` with their SIL Open Font License files.
 
 | Page | File |
 | --- | --- |
-| https://pottalink.com/ | `index.html` |
+| https://pottalink.com/ | `index.html` (styles: `assets/home.css`) |
 | https://pottalink.com/sms-terms/ | `sms-terms/index.html` |
 | https://pottalink.com/privacy/ | `privacy/index.html` |
 | https://pottalink.com/.well-known/assetlinks.json | `.well-known/assetlinks.json` |
