@@ -3,9 +3,9 @@
     "relation": ["delegate_permission/common.get_login_creds"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.pottalink.hha",
+      "package_name": "com.pottalink.app",
       "sha256_cert_fingerprints": [
-        "94:12:43:BC:4E:BA:5D:F7:E1:47:A4:01:B9:93:51:9C:CA:93:62:47:88:A6:D0:38:3C:EB:AD:F0:DE:DF:64:39"
+        "26:23:FC:86:C9:7C:8E:95:46:50:A8:3F:17:AE:AD:18:45:0C:EB:E0:57:B7:A4:D8:CF:84:B6:EE:82:05:0C:F1"
       ]
     }
   }

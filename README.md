@@ -15,11 +15,11 @@ The SMS terms and privacy policy are referenced by the AWS SMS spending-limit re
 
 ## App links for passkeys
 
-Passkeys belong to pottalink.com, and the community apps use them too (hha-app, ADR 0019 and ADR 0022). Android checks `/.well-known/assetlinks.json` before an app may use this domain's passkeys:
+Passkeys belong to pottalink.com, and the shared Pottalink app uses them too (hha-app, ADR 0019, ADR 0022 and ADR 0040). Android checks `/.well-known/assetlinks.json` before an app may use this domain's passkeys:
 
 - It must answer `200` with `Content-Type: application/json`, with no redirect.
 - `delegate_permission/common.get_login_creds` lets the listed app use pottalink.com's sign-in credentials, passkeys included. `handle_all_urls` (Android App Links, opening pottalink.com links in the app) is not granted.
-- Listed app: `com.pottalink.hha`, signed by the EAS upload key (SHA-256 `94:12:43:BC:…:DF:64:39`; full value in hha-app ADR 0022). When the app is on Google Play, the Play app signing key's SHA-256 is added to the same `sha256_cert_fingerprints` list. Each new community app gets its own entry.
+- Listed app: `com.pottalink.app`, the one shared app for every community, signed by its EAS upload key (SHA-256 `26:23:FC:86:…:05:0C:F1`; full value in hha-app ADR 0040). It replaced `com.pottalink.hha` (ADR 0022) before any store release. When the app is on Google Play, the Play app signing key's SHA-256 is added to the same `sha256_cert_fingerprints` list. A community that later publishes its own app gets its own entry.
 - Check what Google reads: `https://digitalassetlinks.googleapis.com/v1/statements:list?source.web.site=https://pottalink.com&relation=delegate_permission/common.get_login_creds`
 
 The iOS file (`/.well-known/apple-app-site-association`) is added once there is an Apple Team ID.
