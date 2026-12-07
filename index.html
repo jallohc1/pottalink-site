@@ -3,43 +3,198 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pottalink: private member apps for community associations</title>
-  <meta name="description" content="Pottalink gives community associations a private, members-only app for their member list, announcements, documents and events.">
-  <link rel="stylesheet" href="/assets/style.css">
+  <title>Pottalink: the members-only app of the Houston Haalipular Association</title>
+  <meta name="description" content="Pottalink is the members-only app of the Houston Haalipular Association (HHA): the member list, announcements, HHA's documents and answers from HHA's own bylaws. Now in testing with HHA members.">
+  <meta name="theme-color" content="#0B2229">
+  <meta property="og:title" content="Pottalink: the members-only app of the Houston Haalipular Association">
+  <meta property="og:description" content="HHA, together in one private app. Sign in with your phone number. No passwords.">
+  <meta property="og:url" content="https://pottalink.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/assets/pottalink-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home.css">
 </head>
 <body>
-  <header>
-    <a class="brand" href="/">Pottalink</a>
-    <nav aria-label="Main">
-      <a href="/" aria-current="page">Home</a>
-      <a href="/sms-terms/">SMS terms</a>
-      <a href="/privacy/">Privacy</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <div class="ring ring-1" aria-hidden="true"></div>
+    <div class="ring ring-2" aria-hidden="true"></div>
+
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="/" aria-current="page">
+        <svg width="29" height="35" viewBox="0 0 58 70" aria-hidden="true"><g transform="translate(-26 -14)"><rect x="26" y="21" width="14" height="62" rx="7" fill="#FFFFFF"/><circle cx="52" cy="40" r="19" fill="none" stroke="#FFFFFF" stroke-width="14"/><circle cx="69.85" cy="46.5" r="10" fill="none" stroke="#F2A93B" stroke-width="7"/></g></svg>
+        <span>Pottalink</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a class="btn btn-white" href="mailto:support@pottalink.com">Contact</a>
+      </div>
     </nav>
+
+    <div class="wrap hero-body">
+      <div class="hero-copy">
+        <p class="pill"><span class="dot" aria-hidden="true"></span>Now in testing with HHA members</p>
+        <h1>HHA, together<br>in one private app.</h1>
+        <p class="lead">Pottalink is the members-only app of the Houston Haalipular Association: the member list, announcements, HHA's documents, and answers from HHA's own bylaws. Sign in with your phone number. No passwords.</p>
+        <div class="actions">
+          <a class="btn btn-amber" href="#how">How it works</a>
+          <a class="btn btn-ghost" href="#privacy">Your privacy</a>
+        </div>
+      </div>
+
+      <div class="phone-col">
+        <div class="phone" role="img" aria-label="An illustration of the app's home screen for HHA: announcements, a question to the bylaws, documents and the member directory.">
+          <div class="screen" aria-hidden="true">
+            <div class="screen-top">
+              <small>Houston Haalipular Association</small>
+              <strong>Welcome</strong>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="tag">Announcements</span>
+                <b>News from HHA's officers</b>
+                <span>On your phone as soon as it's posted</span>
+              </div>
+              <div class="card">
+                <span class="tag teal">Ask</span>
+                <b>How do I stay in good standing?</b>
+                <span>Answered from HHA's bylaws, with the section it came from</span>
+              </div>
+              <div class="card-pair">
+                <div class="card"><b>Documents</b><span>Bylaws, minutes</span></div>
+                <div class="card"><b>Members</b><span>Directory</span></div>
+              </div>
+            </div>
+            <div class="tabs">
+              <span class="on">Home</span><span>Documents</span><span>Ask</span><span>Members</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </header>
-  <main>
-    <h1>Private member apps for community associations</h1>
-    <p class="lead">Pottalink gives a community association one private, members-only place for its member list, announcements, documents, events and governance records.</p>
 
-    <h2>How it works</h2>
-    <p>Each community gets its own space in the Pottalink app. Only people the community has approved can see that space. Officers manage members, documents and events; members read announcements, find documents and take part in events.</p>
-    <p>Members sign in with their mobile phone number. Pottalink sends a one-time sign-in code by text message, and members can then add a passkey (Face ID or fingerprint) so later sign-ins skip the text.</p>
+  <main id="main">
+    <section class="first" aria-label="The Houston Haalipular Association">
+      <div class="wrap">
+        <p>Built for the members of the <strong>Houston Haalipular Association</strong> in Houston, Texas. Membership is decided by HHA; to join, contact the association.</p>
+      </div>
+    </section>
 
-    <h2>Our first community</h2>
-    <p>Pottalink's first community is the Houston Haalipular Association (HHA), a community association in Houston, Texas. Membership is decided by HHA; to join, contact the association.</p>
+    <section id="features" class="wrap section top-half" aria-labelledby="features-title">
+      <div class="intro">
+        <p class="eyebrow">What HHA members get</p>
+        <h2 id="features-title">Everything HHA runs on, in your pocket.</h2>
+      </div>
+      <div class="grid">
+        <article class="feature">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.8c1.7.7 2.8 2.5 3 5.2"/></svg></div>
+          <h3>For HHA members only</h3>
+          <p>Only people HHA approves can open it. Everyone else stays out.</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></div>
+          <h3>HHA's documents, always current</h3>
+          <p>The bylaws, minutes and records in one place, with every version kept. HHA's officers choose who sees each file.</p>
+        </article>
+        <article class="feature dark">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4A1.5 1.5 0 0 1 4 14.5z"/><path d="M9.5 8.8a2.5 2.5 0 1 1 3.2 2.4c-.5.2-.7.6-.7 1.1M12 14h.01"/></svg></div>
+          <h3>Ask the bylaws</h3>
+          <p>Ask in plain English or French and get a short answer from HHA's own documents, with the section it came from. When the documents don't say, it says so.</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 17 5v14L4 13.5z"/><path d="M4 10.5v3M7.5 14.5 9 19.5h2.5L10.5 15.5M19.5 9.5a3 3 0 0 1 0 5"/></svg></div>
+          <h3>Announcements that land</h3>
+          <p>News from HHA's officers reaches every member's phone, not a group chat where it scrolls away.</p>
+        </article>
+      </div>
+    </section>
 
-    <h2>Text messages</h2>
-    <p>Pottalink sends sign-in codes and a small number of account messages by SMS. See the <a href="/sms-terms/">SMS terms</a> for how to opt in and out, and the <a href="/privacy/">privacy policy</a> for how we handle your information.</p>
+    <section id="how" class="wrap section bottom-half" aria-labelledby="how-title">
+      <div class="intro">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Join once. Then just open the app.</h2>
+      </div>
+      <ol class="grid steps">
+        <li>
+          <span class="n" aria-hidden="true">01</span>
+          <h3>HHA approves your membership</h3>
+          <p>HHA decides who's in. To join, contact the association; its officers approve each member.</p>
+        </li>
+        <li>
+          <span class="n" aria-hidden="true">02</span>
+          <h3>Sign in with your phone number</h3>
+          <p>Pottalink texts you a one-time code. No password to create or forget.</p>
+        </li>
+        <li>
+          <span class="n" aria-hidden="true">03</span>
+          <h3>Then just a glance</h3>
+          <p>Add a passkey with Face ID or your fingerprint, and later sign-ins skip the text.</p>
+        </li>
+      </ol>
+    </section>
 
-    <h2>Contact</h2>
-    <p>Email <a href="mailto:support@pottalink.com">support@pottalink.com</a>.</p>
+    <section id="privacy" class="privacy section" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="privacy-head">
+          <p class="eyebrow">Private by design</p>
+          <h2 id="privacy-title">HHA members' details stay within HHA.</h2>
+        </div>
+        <div class="points">
+          <div>
+            <h3>Closed to outsiders</h3>
+            <p>HHA's members, documents and questions are seen only by approved HHA members.</p>
+          </div>
+          <div>
+            <h3>Phone numbers protected</h3>
+            <p>A member's number is shown only to the HHA roles allowed to see it.</p>
+          </div>
+          <div>
+            <h3>HHA decides who sees what</h3>
+            <p>HHA's officers choose which roles see each document and each part of the app.</p>
+          </div>
+          <div>
+            <h3>No passwords to leak</h3>
+            <p>Sign-in uses a one-time code or a passkey on your own phone. We never sell members' information.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap sms" aria-labelledby="sms-title">
+      <div class="sms-box">
+        <h2 id="sms-title">Text messages</h2>
+        <p>Pottalink sends sign-in codes and a small number of account messages by SMS. See the <a href="/sms-terms/">SMS terms</a> for how to opt in and out, and the <a href="/privacy/">privacy policy</a> for how we handle your information.</p>
+      </div>
+    </section>
+
+    <section class="wrap cta-section" aria-labelledby="cta-title">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">Questions about the app?</h2>
+          <p>Email us about the app. For membership, contact the Houston Haalipular Association.</p>
+        </div>
+        <a class="btn btn-night" href="mailto:support@pottalink.com">support@pottalink.com</a>
+      </div>
+    </section>
   </main>
-  <footer>
-    <p>
-      <a href="/sms-terms/">SMS terms</a>
-      <a href="/privacy/">Privacy policy</a>
-      <a href="mailto:support@pottalink.com">support@pottalink.com</a>
-    </p>
-    <p>&copy; 2026 Pottalink, operated by Chernor Jalloh, Houston, Texas.</p>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-brand">
+        <svg width="20" height="24" viewBox="0 0 58 70" aria-hidden="true"><g transform="translate(-26 -14)"><rect x="26" y="21" width="14" height="62" rx="7" fill="#1E5A6E"/><circle cx="52" cy="40" r="19" fill="none" stroke="#1E5A6E" stroke-width="14"/><circle cx="69.85" cy="46.5" r="10" fill="none" stroke="#F2A93B" stroke-width="7"/></g></svg>
+        <p>&copy; 2026 Pottalink. Founded by Chernor Jalloh, Houston, Texas.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/sms-terms/">SMS terms</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="mailto:support@pottalink.com">support@pottalink.com</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
