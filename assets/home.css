@@ -97,7 +97,6 @@ a:hover { color: #143F4E; }
 .card b { font-size: 14px; color: var(--ink); }
 .card .tag { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--amber-ink); }
 .card .tag.teal { color: var(--teal); }
-.source { align-self: flex-start; margin-top: 4px; padding: 3px 8px; border-radius: 6px; background: var(--tint); color: var(--teal); font-size: 11px; }
 .card-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .tabs { margin-top: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 12px 8px 22px; border-top: 1px solid var(--line); background: #fff; font-size: 11px; font-weight: 500; text-align: center; color: var(--muted); }
 .tabs .on { color: var(--teal); font-weight: 600; }
