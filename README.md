@@ -13,10 +13,13 @@ The public website for Pottalink at https://pottalink.com: home page, terms of u
 | https://pottalink.com/sms-terms/ | `sms-terms/index.html` |
 | https://pottalink.com/privacy/ | `privacy/index.html` |
 | https://pottalink.com/.well-known/assetlinks.json | `.well-known/assetlinks.json` |
+| https://pottalink.com/logos/hha-1.png | `logos/hha-1.png` |
 
 The SMS terms and privacy policy are referenced by the AWS SMS spending-limit request and the US toll-free number registration. Their wording (opt-in text, STOP and HELP, "not shared with third parties") is what carriers check, so change them with care and keep the app's consent checkbox text identical to the one quoted on `/sms-terms/`.
 
 Members agree to the terms of use in the app before their first chat (hha-app, ADR 0050). An important change needs a new version date on `/terms/` and a new entry in hha-app's `TERMS_VERSIONS` (`packages/business-logic/src/terms.ts`), so everyone is asked again. Publish the page first: the app links to it.
+
+`logos/` holds the logos the app shows for a community. An officer pastes the picture's address into Community settings on the admin website (hha-app, ADR 0025). `hha-1.png` is the Houston Haalipular Association's own logo made smaller (288 × 288, from hha-app's `packages/design-tokens/brand/hha-logo.png`), never redrawn or recoloured. Phones keep a picture once they have it, so a changed logo gets a new file name (`hha-2.png`), and the old file stays until no community uses it.
 
 `CNAME` sets the custom domain; `.nojekyll` tells GitHub Pages to serve the files as they are (it also makes Pages serve the `.well-known` folder). DNS records for pottalink.com are in Route 53 in the AWS account that holds the domain.
 
